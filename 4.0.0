@@ -1,0 +1,24 @@
+The following packages are already present in the pyproject.toml and will be skipped:
+
+  - fastapi
+  - requests
+  - loguru
+  - joblib
+  - scikit-learn
+  - mangum
+  - sqlalchemy
+  - pymysql
+  - passlib
+  - bcrypt
+
+If you want to update it to the latest compatible version, you can use `poetry update package`.
+If you prefer to upgrade it to the latest available version, you can use `poetry add package@latest`.
+
+Using version ^3.5.0 for python-jose
+
+Updating dependencies
+Resolving dependencies...
+
+No dependencies to install or update
+
+Writing lock file
